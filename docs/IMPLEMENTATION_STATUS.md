@@ -76,6 +76,7 @@
 - Catalogo aggiornato con backlog alimenti wave 1: `Chiodi di garofano`, `Strutto`, `Maionese`, `Patate dolci`, `Vanillina`, `Pane toast`, `Crauti`, `Burro chiarificato`, `Macinato di maiale`
 - Catalogo aggiornato con backlog non alimenti wave 1: `Sapone cucina`, `Ramechini alluminio`, `Sacchetti pattume compostabile`, `Sacchetti pattume indifferenziato`, `Deodorante auto`, `Stracci lavandino`, `Scotch carta`
 - Catalogo aggiornato con backlog alimenti wave 2: `Acqua di cocco`, `Petto d’oca`, `Cetrioli`, `Pane grattato`, `Cavolo`, `Speck`, `Cioccolatini`, `Patatine`, `Piadina`, `Roastbeef`, `Radicchio rosso`, `Lievito`, `Tè`, `Spiedini misti`, `Taralli`, `Fegatini di pollo`
+- Backlog non alimentare riesaminato: `Percarbonato di sodio`, `Acido citrico in polvere`, `Candeggina profumata`, `Lamette`, `Pile AAA`, `Contenitori in vetro`, `Deodorante intimo` e `Calze Chiara` non vengono catalogati in questa fase e restano intenzionalmente `OPEN`
 - Endpoint autocomplete fuzzy
 - Auto-assegnazione categoria
 - UI raggruppata per categoria
