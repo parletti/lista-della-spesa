@@ -94,6 +94,7 @@ Esegui in ordine i file in `supabase/migrations/`:
 35. `20260319123000_step7_catalog_remove_unused_carne_pesce.sql`
 36. `20260511113000_step7_catalog_add_backlog_foods_wave1.sql`
 37. `20260511120000_step7_catalog_add_backlog_non_foods_wave1.sql`
+38. `20260911123000_step7_catalog_add_backlog_foods_wave2.sql`
 
 ## Comandi utili
 ```bash
