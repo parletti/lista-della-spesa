@@ -95,6 +95,8 @@ Esegui in ordine i file in `supabase/migrations/`:
 36. `20260511113000_step7_catalog_add_backlog_foods_wave1.sql`
 37. `20260511120000_step7_catalog_add_backlog_non_foods_wave1.sql`
 38. `20260911123000_step7_catalog_add_backlog_foods_wave2.sql`
+39. `20261230120000_catalog_wave3.sql`
+40. `20261230130000_catalog_wave4.sql`
 
 ## Comandi utili
 ```bash

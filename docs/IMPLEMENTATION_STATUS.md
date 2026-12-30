@@ -76,7 +76,9 @@
 - Catalogo aggiornato con backlog alimenti wave 1: `Chiodi di garofano`, `Strutto`, `Maionese`, `Patate dolci`, `Vanillina`, `Pane toast`, `Crauti`, `Burro chiarificato`, `Macinato di maiale`
 - Catalogo aggiornato con backlog non alimenti wave 1: `Sapone cucina`, `Ramechini alluminio`, `Sacchetti pattume compostabile`, `Sacchetti pattume indifferenziato`, `Deodorante auto`, `Stracci lavandino`, `Scotch carta`
 - Catalogo aggiornato con backlog alimenti wave 2: `Acqua di cocco`, `Petto d’oca`, `Cetrioli`, `Pane grattato`, `Cavolo`, `Speck`, `Cioccolatini`, `Patatine`, `Piadina`, `Roastbeef`, `Radicchio rosso`, `Lievito`, `Tè`, `Spiedini misti`, `Taralli`, `Fegatini di pollo`
-- Backlog non alimentare riesaminato: `Percarbonato di sodio`, `Acido citrico in polvere`, `Candeggina profumata`, `Lamette`, `Pile AAA`, `Contenitori in vetro`, `Deodorante intimo` e `Calze Chiara` non vengono catalogati in questa fase e restano intenzionalmente `OPEN`
+- Dopo la wave 4 restano aperte sei richieste non alimentari: percarbonato di sodio, acido citrico in polvere, candeggina profumata, pile AAA, contenitori in vetro e calze Chiara.
+- Catalogo wave 3 (20261230120000_catalog_wave3.sql): 17 alimenti con stime nutrizionali e nichel UNKNOWN, 3 prodotti Igiene e Casa e alias Prugne per Prugna. Erano da chiarire bicarbonato, fettine per involtini, gelatina, brioche varie e fuselli o sottocoscia di pollo.
+- Catalogo wave 4 (20261230130000_catalog_wave4.sql): risolte le cinque richieste della wave 3 e quelle per deodorante intimo e lamette. Sei alimenti con stime generiche e nichel UNKNOWN. La voce combinata resta visibile con il testo originale ed e' collegata ai fuselli. Le sottocosce sono una voce distinta.
 - Endpoint autocomplete fuzzy
 - Auto-assegnazione categoria
 - UI raggruppata per categoria
