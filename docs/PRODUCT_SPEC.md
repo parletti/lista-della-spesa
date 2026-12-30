@@ -98,6 +98,7 @@ Dal pulsante `...`:
 - Ordinamento e leggibilita lista (categoria + nome)
 - Suggerimenti coerenti da catalogo
 - Segnalazione livello nichel nei suggerimenti e nel dettaglio item
+- Per le ondate 3 e 4 si applicano i [criteri per porzione](NICKEL.md), con stime anche per analogia.
 - Registrazione automatica prodotti mancanti in backlog globale deduplicato
 - Supporto uso da browser desktop e mobile (iPhone incluso via browser/PWA)
 - Segnalazione presenza realtime a livello famiglia durante la spesa

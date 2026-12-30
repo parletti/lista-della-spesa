@@ -79,6 +79,7 @@
 - Dopo la wave 4 restano aperte sei richieste non alimentari: percarbonato di sodio, acido citrico in polvere, candeggina profumata, pile AAA, contenitori in vetro e calze Chiara.
 - Catalogo wave 3 (20261230120000_catalog_wave3.sql): 17 alimenti con stime nutrizionali e nichel UNKNOWN, 3 prodotti Igiene e Casa e alias Prugne per Prugna. Erano da chiarire bicarbonato, fettine per involtini, gelatina, brioche varie e fuselli o sottocoscia di pollo.
 - Catalogo wave 4 (20261230130000_catalog_wave4.sql): risolte le cinque richieste della wave 3 e quelle per deodorante intimo e lamette. Sei alimenti con stime generiche e nichel UNKNOWN. La voce combinata resta visibile con il testo originale ed e' collegata ai fuselli. Le sottocosce sono una voce distinta.
+- Revisione [nichel delle ondate 3 e 4](NICKEL.md) dopo il seed iniziale UNKNOWN. 17 bassi, 1 medio, 1 alto e 4 non disponibili.
 - Endpoint autocomplete fuzzy
 - Auto-assegnazione categoria
 - UI raggruppata per categoria

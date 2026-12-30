@@ -97,6 +97,7 @@ Esegui in ordine i file in `supabase/migrations/`:
 38. `20260911123000_step7_catalog_add_backlog_foods_wave2.sql`
 39. `20261230120000_catalog_wave3.sql`
 40. `20261230130000_catalog_wave4.sql`
+41. `20261230140000_nickel_waves_3_4.sql` ([criteri e fonti](docs/NICKEL.md))
 
 ## Comandi utili
 ```bash

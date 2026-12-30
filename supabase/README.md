@@ -113,6 +113,7 @@ File migration:
 - `supabase/migrations/20260911123000_step7_catalog_add_backlog_foods_wave2.sql`
 - `supabase/migrations/20261230120000_catalog_wave3.sql`
 - `supabase/migrations/20261230130000_catalog_wave4.sql`
+- `supabase/migrations/20261230140000_nickel_waves_3_4.sql`
 
 ### Come applicarla
 1. Apri Supabase Dashboard.
@@ -161,7 +162,8 @@ File migration:
 39. Aggiunta wave backlog non alimenti con chiusura backlog automatica per 7 prodotti (`Sapone cucina`, `Ramechini alluminio`, `Sacchetti pattume compostabile`, `Sacchetti pattume indifferenziato`, `Deodorante auto`, `Stracci lavandino`, `Scotch carta`).
 40. Aggiunta wave backlog alimenti 2 con nutrizione, nichel e chiusura backlog automatica per 16 prodotti.
 41. Wave 3 aggiunge 20 prodotti e collega Prugne a Prugna.
-42. Wave 4 aggiunge 8 prodotti per 7 richieste. Per i 23 alimenti delle due wave le stime nutrizionali sono generiche e il nichel resta UNKNOWN in attesa di verifica.
+42. Wave 4 aggiunge 8 prodotti per 7 richieste. Le stime nutrizionali sono generiche.
+43. Nichel aggiornato per 19 alimenti su 23, solo su record UNKNOWN non verificati.
 
 ### Regola operativa nutrizione
 Per ogni nuova migration che aggiunge prodotti alimentari in catalogo, includere anche i corrispondenti record in `product_nutrition_facts` nello stesso ciclo e2e.
